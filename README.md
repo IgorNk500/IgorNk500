@@ -6,12 +6,12 @@
 | ------------ | --------- |
 | Python 🐍    | ***PRO*** |
 | Batch        | Very good |
-| Bash/Sh      | Very good |
+| Bash / Sh      | Very good |
 | Markdown ⬇️  | Very good |
 | EditorConfig | Very good |
 | JSON 🤖      | Very good |
 | C# 🦈        | Good      |
-| CFG/YAML     | Good      |
+| CFG / YAML     | Good      |
 | VBS          | Good      |
 | HTML         | Good      |
 | CSS          | Good      |
@@ -22,7 +22,7 @@
 ## Python libraries
 **I create all my Python libraries using a [template](lib_template.md).**
 
-### 🔭 I’m currently working on familiars.
+### 🔭 I’m currently working on Reticulum Bridge.
 
 <!--
 **IgorNk500/IgorNk500** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
