@@ -10,12 +10,12 @@
 | Markdown ⬇️  | Very good |
 | EditorConfig | Very good |
 | JSON 🤖      | Very good |
+| C / C++      | Very good |
 | C# 🦈        | Good      |
 | CFG / YAML     | Good      |
 | Visual Basic Script          | Good      |
 | HTML         | Good      |
 | CSS          | Good      |
-| C / C++      | Good      |
 | Assembler    | Low       |
 | JavaScript   | Low       |
 | Java         | Low       |
