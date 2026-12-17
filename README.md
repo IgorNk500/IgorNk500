@@ -12,7 +12,7 @@
 | JSON 🤖      | Very good |
 | C# 🦈        | Good      |
 | CFG / YAML     | Good      |
-| VBS          | Good      |
+| Visual Basic Script          | Good      |
 | HTML         | Good      |
 | CSS          | Good      |
 | C / C++      | Good      |
